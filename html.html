@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apprendre le HTML</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            color: white;
+            margin-bottom: 50px;
+            padding: 40px 20px;
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.1em;
+        }
+
+        .courses-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            padding: 20px;
+        }
+
+        .course-card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease;
+        }
+
+        .course-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .course-icon {
+            font-size: 2.5em;
+            margin-bottom: 15px;
+        }
+
+        .course-card h2 {
+            color: #667eea;
+            margin-bottom: 15px;
+            font-size: 1.8em;
+        }
+
+        .course-card p {
+            color: #666;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+
+        .btn {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1em;
+            font-weight: bold;
+            transition: opacity 0.3s ease;
+        }
+
+        .btn:hover {
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌐 Apprendre le HTML</h1>
+            <p>Apprenez les bases du HTML pour créer des pages web</p>
+        </header>
+
+        <div class="courses-grid">
+            <div class="course-card">
+                <div class="course-icon">📝</div>
+                <h2>Les Balises</h2>
+                <p>Découvrez les balises HTML essentielles pour structurer vos pages web.</p>
+                <a href="balise.html">
+                    <button class="btn">Commencer</button>
+                </a>
+            </div>
+
+            <div class="course-card">
+                <div class="course-icon">🎨</div>
+                <h2>Les Attributs</h2>
+                <p>Maîtrisez les attributs HTML pour ajouter des propriétés à vos éléments.</p>
+                <a href="attribut.html">
+                    <button class="btn">Commencer</button>
+                </a>
+            </div>
+
+            <div class="course-card">
+                <div class="course-icon">📚</div>
+                <h2>La Structure</h2>
+                <p>Apprenez à organiser correctement la structure de vos documents HTML.</p>
+                <a href="structure.html">
+                    <button class="btn">Commencer</button>
+                </a>
+            </div>
+
+            <div class="course-card">
+                <div class="course-icon">🔗</div>
+                <h2>Les Liens</h2>
+                <p>Créez des liens hypertextes pour naviguer entre vos pages web.</p>
+                <button class="btn">Commencer</button>
+            </div>
+
+            <div class="course-card">
+                <div class="course-icon">🖼️</div>
+                <h2>Les Images</h2>
+                <p>Intégrez des images dans vos pages pour les rendre plus attrayantes.</p>
+                <button class="btn">Commencer</button>
+            </div>
+
+            <div class="course-card">
+                <div class="course-icon">📋</div>
+                <h2>Les Formulaires</h2>
+                <p>Créez des formulaires interactifs pour collecter des données.</p>
+                <button class="btn">Commencer</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
